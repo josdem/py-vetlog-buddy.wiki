@@ -7,6 +7,7 @@ In order to run this application in your local computer:
   - `export VETLOG_PASSWORD=${YOUR_DB_PASSWORD}`
   - `export DATABASE=vetlog`
   - `export HOST=localhost`
+  - `export FACTOR=0.5`
 
 For Windows users:
   - Set your database credentials in the [.env file](https://github.com/josdem/py-vetlog-analyzer/blob/main/.env)
